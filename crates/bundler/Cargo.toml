@@ -1,0 +1,15 @@
+[package]
+name = "webmcp-bundler"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "webmcp-bundler"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+cef = { version = "=158.1.1", default-features = false, features = ["build-util"] }
+clap.workspace = true
+semver = "1"

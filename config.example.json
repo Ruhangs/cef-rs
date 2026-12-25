@@ -1,0 +1,13 @@
+{
+  "targetUrl": null,
+  "panelUrl": null,
+  "windowTitle": "WebMCP Browser",
+  "windowWidth": 1440,
+  "windowHeight": 900,
+  "layoutMode": "main_only",
+  "panelWidth": 420,
+  "lazyPanel": true,
+  "enableWebMcp": true,
+  "remoteDebuggingPort": 0,
+  "extraChromiumFeatures": []
+}
